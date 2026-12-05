@@ -1,0 +1,28 @@
+.bouquet-art{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.experience--flowers .flowers-screen{max-width:940px;margin:auto}
+.experience--flowers .flower-workbench{max-width:920px;grid-template-columns:1.05fr 1fr}
+.experience--flowers .flower-controls{padding:23px}
+.experience--flowers .flower-row{padding:7px 10px}
+.experience--flowers .flower-thumb{width:32px;height:43px}
+.experience--flowers .bouquet-studio{padding:20px}
+.experience--flowers .bouquet-studio>.bouquet-preview{width:280px;height:302px;margin:0 auto}
+.experience--flowers .flower-fieldset{margin-top:20px}
+.experience--flowers .section-heading{font-size:26px}
+.experience--flowers .screen-subtitle{margin:10px 0 18px}
+/* Only these decorations vary; the main top sticker is unchanged on other screens. */
+@media(max-width:640px){
+ .experience--flowers .flower-workbench{grid-template-columns:1fr;max-width:390px}
+ .experience--flowers .flower-controls{padding:20px 18px}
+ .experience--flowers .flower-row{padding:9px 11px}
+ .experience--flowers .flower-info strong{font-size:13px}
+ .experience--flowers .section-heading{font-size:20px;line-height:1.65}
+ .experience--flowers .bouquet-studio>.bouquet-preview{width:224px;height:242px}
+ .experience--flowers .bouquet-studio{padding:12px 16px}
+ .yay-loose-gif{width:42px;height:54px}
+ .yay-loose-gif:nth-child(1){top:9%!important;left:4%!important;right:auto!important}
+ .yay-loose-gif:nth-child(2){top:16%!important;right:4%!important;left:auto!important}
+ .yay-loose-gif:nth-child(3){top:45%!important;left:1%!important;right:auto!important}
+ .yay-loose-gif:nth-child(4){top:61%!important;right:1%!important;left:auto!important}
+ .yay-loose-gif:nth-child(5){top:83%!important;left:6%!important;right:auto!important}
+}
+@media(max-height:620px){.experience--flowers .flower-controls{padding:15px 18px}.experience--flowers .flower-row{padding:5px 9px}.experience--flowers .bouquet-studio>.bouquet-preview{width:228px;height:246px}.experience--flowers .section-heading{font-size:21px}}

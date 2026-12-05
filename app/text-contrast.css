@@ -1,0 +1,15 @@
+/* Final text palette: keep every label dark even when older page styles set muted colors. */
+:root{--ink:#351221;--muted:#351221}
+body{color:#351221}
+.experience :is(h1,h2,h3,p,span,small,strong,a,button,label,legend,dt,dd,input,time),
+.pixel-button,.reaction-popup,.reaction-popup>span{color:#351221!important}
+.experience :is(p,small,label,legend,dt,.eyebrow,.section-label,.pixel-label,.header-note,.header-stamp,.text-button,.calendar-selection,.calendar-weekday,.barcode-name,.ticket-foot,.stub-note,.site-footer){font-weight:800}
+.experience :is(.screen-subtitle,.eyebrow,.bonus-message,.download-feedback,.site-footer,.ticket-details,.flower-info,.studio-hint,.tiny-text){opacity:1!important}
+.experience :is(.ask-heading,.section-heading,.yay-heading){text-shadow:0 1px 0 #fff9ed80!important}
+.experience .screen-subtitle{font-size:14px;font-weight:800;line-height:1.7}
+.experience .eyebrow{font-size:11px;letter-spacing:1.3px;font-weight:900}
+.experience :is(.ticket-top .pixel-label,.ticket-people div>span,.ticket-foot,.stub-note,.calendar-weekday,.flower-info>span){font-weight:800}
+.experience button:disabled,.pixel-button:disabled{opacity:1!important;color:#4d2537!important}
+.experience input::placeholder{color:#4d2537;opacity:1}
+.experience .picker-tabs>button[aria-pressed=true]{border-color:#64233e}
+@media(max-width:640px){.experience .screen-subtitle{font-size:13px}.experience .eyebrow{font-size:10px;letter-spacing:1.1px}}

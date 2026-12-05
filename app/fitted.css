@@ -1,0 +1,81 @@
+/* Fit every step into the visible viewport. Large editors use short substeps on mobile. */
+.experience--fitted:not(.experience--ask){grid-template-rows:minmax(0,1fr) auto}
+.sticker-image{image-rendering:auto}
+.experience--fitted{height:100svh;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.experience--fitted .site-header{width:100%;padding:clamp(9px,1.8svh,18px) 30px}
+.experience--fitted .main-content{height:100%;min-height:0;max-height:100%;margin:0 auto;padding:0 22px;display:flex;align-items:stretch}
+.screen-viewport{width:100%;height:100%;min-height:0;display:flex;align-items:center;justify-content:center;position:relative;overflow:clip;outline:none;padding:8px 0}
+.screen-viewport>.screen{flex-shrink:0;transform-origin:center center}
+.experience--fitted .site-footer{padding:8px 15px 12px;gap:4px}
+.experience--fitted .footer-edition{display:none}
+.experience--fitted .journey{margin-bottom:7px}
+.experience--fitted .sticker-small{width:67px;height:72px;margin:5px 0 15px;padding:4px}
+.experience--fitted .sticker-small .bunny-art,.experience--fitted .sticker-small .sticker-image{height:55px}
+.experience--fitted .sticker-small .sticker-caption{font-size:4px;bottom:4px}
+.experience--fitted .eyebrow{margin-bottom:10px}
+.experience--fitted .section-heading{font-size:clamp(17px,2.2vw,24px);line-height:1.6}
+.experience--fitted .screen-subtitle{margin:10px 0 17px;font-size:12px}
+.experience--fitted .inner-thought{margin-bottom:22px}
+.experience--fitted .bonus-message{margin-top:18px;min-height:30px}
+.experience--fitted .note-screen .eyebrow{margin-bottom:18px}
+.experience--fitted .note-body{padding:19px 26px 12px}
+.experience--fitted .note-text{font-size:13px;line-height:1.85;min-height:0;white-space:pre-wrap}
+.experience--fitted .note-bottom{padding-top:14px;min-height:42px}
+.experience--fitted .window-bar{padding:11px 16px;font-size:9px}
+.experience--fitted .window-footer{padding:13px}
+.experience--fitted .flower-workbench{max-width:770px;margin:0}
+.experience--fitted .flower-controls{padding:18px}
+.experience--fitted .flower-row{padding:4px 8px}
+.experience--fitted .flower-thumb{height:39px;width:29px}
+.experience--fitted .flower-list{gap:6px}
+.experience--fitted .section-label{margin-bottom:11px}
+.experience--fitted .flower-fieldset{margin-top:18px}
+.experience--fitted .swatch-line{margin:9px 0}
+.experience--fitted .style-choices{margin-top:13px}
+.experience--fitted .bouquet-studio{padding:19px}
+.experience--fitted .bouquet-studio>.bouquet-preview{width:234px;height:252px;margin:0}
+.experience--fitted .bouquet-studio>.bouquet-preview .bouquet-stems{transform:scale(.9);transform-origin:50% 80%}
+.experience--fitted .studio-divider{margin:12px}
+.experience--fitted .studio-hint{margin-bottom:14px}
+.flower-mobile-next,.flower-mobile-back{display:none}
+.glass-picker{max-width:405px;padding:20px 26px 24px;background:linear-gradient(135deg,#fffdf5a8,#ffe3ed66);border:1px solid #ffffffe6;box-shadow:0 12px 40px #a14e7420,inset 0 1px 0 #ffffffb3,0 0 0 1px #bc7e9b2b;backdrop-filter:blur(22px) saturate(135%);-webkit-backdrop-filter:blur(22px) saturate(135%);border-radius:20px}
+.picker-tabs{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:13px;color:#a96786}
+.picker-tabs>button{background:none;border:0;border-bottom:2px solid transparent;padding:6px 5px;font-size:10px;letter-spacing:1.6px;text-transform:uppercase;color:#ae7891}
+.picker-tabs>button[aria-pressed=true]{border-color:#bc557f;color:#903957}
+.calendar-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}
+.calendar-header h2{font-size:18px;font-weight:900;letter-spacing:-.4px;margin:0}
+.calendar-header>button{border:1px solid #ffffffe0;background:#ffffff66;border-radius:9px;width:32px;height:32px;color:#a14a72;font-size:24px;line-height:1}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;align-items:center;text-align:center}
+.calendar-weekday{font-size:9px;letter-spacing:1px;color:#ae7891;padding:4px 0}
+.calendar-grid>button{border:1px solid transparent;border-radius:10px;background:#ffffff35;height:36px;font-size:12px;font-weight:800;color:#8c3f60;padding:0;transition:background .15s,box-shadow .15s}
+.calendar-grid>button:hover:not(:disabled){background:#ffffffb3;border-color:#e6adc1}
+.calendar-grid>button[aria-current=date]{border-color:#cd89a5}
+.calendar-grid>button.selected{background:#bd5681;color:#fff9f1;box-shadow:0 3px 9px #a74f6f30;border-color:#bc507a}
+.calendar-grid>button:disabled{opacity:.25}
+.calendar-time{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px;padding-top:13px;border-top:1px solid #ffffffc2}
+.calendar-time label{font-size:11px;text-align:left}.calendar-time small{display:block;font-size:8px;color:#b18298;letter-spacing:1px}
+.calendar-time input{color:#8c3f60;background:#ffffff70;border:1px solid #ffffffde;border-radius:8px;padding:7px 9px;min-width:115px;font:700 12px var(--font-nunito),sans-serif}
+.calendar-time input:focus-visible{outline:2px solid #b45b80;outline-offset:3px}
+.calendar-selection{font-size:10px;line-height:1.7;color:#a06480;margin:13px 0;min-height:17px}
+.glass-picker>.pixel-button{padding:12px 15px;font-size:8px;min-height:43px}
+.calendar-summary{font-size:14px;margin:10px 0 22px;font-weight:800}.calendar-summary>span{display:block;font-size:10px;font-weight:600;color:#a56884;margin-top:3px}
+.glass-picker .activity-options{margin-bottom:20px}.glass-picker .activity-option{background:#ffffff66;border-color:#ffffffc4;padding:12px 9px}.glass-picker .activity-option.selected{background:#efc5d5;border-color:#c37294;padding:11px 8px}.glass-picker .activity-option strong{font-size:11px}.glass-picker .activity-option small{font-size:8px}.glass-picker .activity-icon{font-size:19px}
+.experience--date .back-link{margin-top:8px;font-size:10px}
+.experience--ticket .ticket-main{padding:19px 26px 16px}.experience--ticket .ticket-title{font-size:31px;margin:15px 0}.experience--ticket .ticket-title>span{font-size:18px}.experience--ticket .ticket-people{padding:11px 0}.experience--ticket .ticket-details{margin:13px 0 17px;gap:8px}.experience--ticket .ticket-actions{margin-top:20px}.experience--ticket .download-feedback{margin:12px 0 5px}
+@media(max-width:640px){
+ .experience--fitted .site-header{padding:11px 20px}.experience--fitted .site-footer{font-size:8px;padding:7px 10px 9px}.experience--fitted .main-content{padding-inline:20px}
+ .experience--fitted .section-heading{font-size:17px;line-height:1.65}.experience--fitted .screen-subtitle{font-size:11px;margin:8px 0 12px}.experience--fitted .eyebrow{font-size:8px}
+ .experience--fitted .sticker-small{width:58px;height:63px;margin-bottom:12px}.experience--fitted .sticker-small .bunny-art,.experience--fitted .sticker-small .sticker-image{height:46px}
+ .experience--fitted .note-window{max-width:400px}.experience--fitted .note-body{padding:17px 20px 10px}.experience--fitted .note-text{font-size:12px;line-height:1.8;min-height:0}.experience--fitted .note-bottom{min-height:36px;padding-top:8px}
+ .flower-mobile-next{display:inline-flex;margin:17px auto 0;font-size:8px!important;min-height:44px!important}.flower-mobile-back{display:block;margin:0 0 10px;font-size:10px}
+ .experience--fitted .flower-workbench{max-width:370px}.experience--fitted .flower-controls{padding:17px 16px}.experience--fitted .flower-row{padding:6px 9px}.experience--fitted .flower-thumb{height:40px}
+ .flower-workbench[data-panel=stems] .flower-fieldset,.flower-workbench[data-panel=stems] .bouquet-studio,.flower-workbench[data-panel=stems] .flower-mobile-back{display:none}
+ .flower-workbench[data-panel=wrap] .flower-controls>.section-label,.flower-workbench[data-panel=wrap] .flower-list,.flower-workbench[data-panel=wrap] .flower-mobile-next{display:none}
+ .experience--fitted .flower-fieldset{margin-top:0}.experience--fitted .swatch-line{margin:8px 0}.experience--fitted .style-choices{margin-top:10px}.experience--fitted .style-choices button{padding:4px}
+ .experience--fitted .bouquet-studio{padding:13px 15px}.experience--fitted .bouquet-studio>.pixel-label,.experience--fitted .preview-handwriting,.experience--fitted .studio-divider,.experience--fitted .studio-hint,.experience--fitted .bouquet-studio>.tiny-text{display:none}
+ .experience--fitted .bouquet-studio>.bouquet-preview{width:190px;height:205px;margin:0 auto 4px}.experience--fitted .bouquet-studio>.bouquet-preview .bouquet-stems{transform:scale(.72);transform-origin:35% 60%}
+ .experience--fitted .bouquet-reading{gap:9px}.experience--fitted .bouquet-reading p{font-size:11px}.experience--fitted .bouquet-reading .text-button{font-size:9px;padding:3px}.experience--fitted .bouquet-reading .pixel-label{font-size:6px}
+ .glass-picker{padding:15px 20px 19px;max-width:350px}.calendar-grid{gap:3px}.calendar-grid>button{height:34px}.calendar-header h2{font-size:16px}.calendar-time{margin-top:11px;padding-top:10px}.calendar-selection{font-size:9px;margin:10px 0}.picker-tabs{margin-bottom:8px}.calendar-summary{margin:7px 0 18px}.glass-picker .activity-options{gap:8px;margin-bottom:17px}
+ .experience--ticket .ticket-main{padding:17px 20px 13px}.experience--ticket .ticket-title{font-size:27px;margin:12px 0}.experience--ticket .ticket-title>span{font-size:15px}.experience--ticket .ticket-people strong{font-size:16px}.experience--ticket .ticket-people{padding:9px 0}.experience--ticket .ticket-details{font-size:10px;gap:7px;margin:12px 0 15px}.experience--ticket .ticket-stub{padding:12px 15px;gap:2px 10px}.experience--ticket .ticket-actions{margin-top:16px;gap:10px}.experience--ticket .ticket-actions .pixel-button{min-height:40px;padding:10px;font-size:7px}.experience--ticket .ticket-actions .pixel-button:first-child{width:auto;flex-basis:100%;max-width:240px}.experience--ticket .download-feedback{font-size:9px;margin-top:10px}.experience--ticket .text-button{font-size:9px}
+}
+@media(max-height:650px){.experience--fitted .journey{display:none}.experience--fitted .site-footer{padding:5px 10px}.experience--fitted .site-header{padding-block:9px}.experience--fitted .sticker-small{width:50px;height:54px;margin-bottom:10px}.experience--fitted .sticker-small .bunny-art,.experience--fitted .sticker-small .sticker-image{height:39px}.experience--fitted .eyebrow{margin-bottom:7px}.experience--fitted .screen-subtitle{margin:7px 0 10px}.experience--fitted .section-heading{font-size:17px}.experience--fitted .note-text{font-size:11px;line-height:1.7}.experience--fitted .calendar-grid>button{height:30px}}

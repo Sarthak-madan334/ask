@@ -1,0 +1,11 @@
+.pixel-sky-background{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(#c9a8ff,#f8b8e0 40%,#ffecd0);overflow:hidden}
+.pixel-sky-canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+.character-sticker{position:relative;flex-shrink:0;width:145px;height:145px;margin:5px 0 22px;line-height:0;background:none;border:0;box-shadow:none}
+.character-image{display:block;width:100%;height:100%;object-fit:contain;image-rendering:auto;border:0}
+.character-sticker>.bunny-art{width:100%;height:100%;background:transparent}
+.character-tap{display:block;width:100%;height:100%;padding:0;border:0;background:transparent;border-radius:12px}
+.character-small{width:68px;height:68px;margin:4px 0 13px}
+.experience--ask .character-sticker{width:clamp(84px,18svh,140px);height:clamp(84px,18svh,140px);margin-bottom:clamp(12px,2.6svh,21px)}
+.experience--yay .character-sticker{width:145px;height:145px;margin-bottom:22px}
+@media(max-width:640px){.character-sticker{width:125px;height:125px}.character-small{width:58px;height:58px;margin-bottom:11px}.experience--yay .character-sticker{width:128px;height:128px}.yay-loose-gif:first-child{top:16%!important;left:4%!important}.yay-loose-gif:nth-child(2){top:69%!important;right:3%!important;left:auto!important}}
+@media(max-height:620px){.character-small{width:47px;height:47px;margin-bottom:9px}.experience--ask .character-sticker{width:76px;height:76px;margin-bottom:10px}.experience--yay .character-sticker{width:108px;height:108px;margin-bottom:16px}}

@@ -1,0 +1,7 @@
+.note-navigation{display:flex;align-items:center;justify-content:center;gap:20px;min-height:70px}
+.note-page-number{font-family:var(--font-nunito),sans-serif;font-size:12px;letter-spacing:1px;font-weight:900}
+.experience--note .note-window{max-width:590px}
+.experience--note .note-text{font-size:15px;line-height:1.8;min-height:265px}
+.experience--note .note-body{padding:22px 28px 14px}
+.experience--note .note-bottom{min-height:43px}
+@media(max-width:640px){.experience--note .note-window{max-width:440px}.experience--note .note-text{font-size:13px;line-height:1.8;min-height:260px}.experience--note .note-body{padding:18px 20px 12px}.note-navigation{gap:12px;min-height:64px}.note-navigation .text-button{font-size:10px}.note-page-number{font-size:11px}}

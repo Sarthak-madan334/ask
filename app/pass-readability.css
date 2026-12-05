@@ -1,0 +1,55 @@
+.experience--ticket .date-pass{max-width:960px;grid-template-columns:minmax(0,1fr) 236px;background:#fffaf0;border-color:#8d3f5e}
+.experience--ticket .ticket-main{padding:28px 36px 24px}
+.experience--ticket .ticket-top .pixel-label,.experience--ticket .ticket-stub>.pixel-label{font-size:12px;color:#5e263f;letter-spacing:1.3px}
+.experience--ticket .ticket-title{font-size:43px;margin:19px 0;color:#70223f}
+.experience--ticket .ticket-title>span{font-size:25px}
+.experience--ticket .ticket-people{padding:16px 0;gap:20px}
+.experience--ticket .ticket-people strong{font-size:26px;line-height:1.4;color:#592039}
+.experience--ticket .ticket-people div>span{font-size:11px;color:#643049;letter-spacing:.8px}
+.experience--ticket .ticket-amp{color:#8e3c5d}
+.experience--ticket .ticket-details{font-size:16px;gap:13px;margin:22px 0 26px}
+.experience--ticket .ticket-details>div{grid-template-columns:80px minmax(0,1fr);gap:14px}
+.experience--ticket .ticket-details dt{color:#643049;font-weight:800}
+.experience--ticket .ticket-details dd{color:#592039}
+.experience--ticket .ticket-details dd>small{font-size:13px;color:#643049;margin-top:4px}
+.experience--ticket .confirmed-badge{font-size:13px;color:#32432d;padding:4px 10px;background:#e1e9d8}
+.experience--ticket .ticket-foot{font-size:10px;letter-spacing:.7px;color:#643049}
+.experience--ticket .ticket-stub{background:#f2dce4;padding:26px 22px}
+.experience--ticket .ticket-number{font-size:24px;color:#70223f}
+.experience--ticket .barcode-name{font-size:12px;color:#592039;letter-spacing:1.2px;max-width:190px}
+.experience--ticket .stub-note{font-size:12px;color:#643049;line-height:1.7}
+.experience--ticket .ticket-actions{margin-top:21px;gap:15px}
+.experience--ticket .ticket-actions .pixel-button{font-size:10px;padding:14px 19px;min-height:48px}
+.experience--ticket .download-feedback{font-size:13px;color:#592039;font-weight:800;margin:14px 0 5px}
+.experience--ticket .text-button{font-size:12px;color:#592039;font-weight:800}
+.experience.experience--ticket .ticket-heading{font-size:clamp(28px,3.6vw,44px);line-height:1.25}
+.experience.experience--ticket .screen-subtitle{font-size:17px;color:#592039;margin:10px 0 20px}
+.experience.experience--ticket .eyebrow{font-size:13px;color:#592039;margin-bottom:11px}
+.experience--ticket .sticker-small{width:51px;height:55px;margin-bottom:10px}
+.experience--ticket .sticker-small .bunny-art{height:39px}
+@media(max-width:640px){
+ .experience--ticket .date-pass{max-width:440px;grid-template-columns:1fr}
+ .experience--ticket .ticket-main{padding:18px 20px 15px}
+ .experience--ticket .ticket-top .pixel-label,.experience--ticket .ticket-stub>.pixel-label{font-size:9px}
+ .experience--ticket .ticket-title{font-size:28px;margin:12px 0}
+ .experience--ticket .ticket-title>span{font-size:18px}
+ .experience--ticket .ticket-people{padding:11px 0;gap:12px}
+ .experience--ticket .ticket-people strong{font-size:20px}
+ .experience--ticket .ticket-people div>span{font-size:8px}
+ .experience--ticket .ticket-details{font-size:13px;gap:8px;margin:13px 0 17px}
+ .experience--ticket .ticket-details>div{grid-template-columns:59px minmax(0,1fr);gap:8px}
+ .experience--ticket .ticket-details dd>small{font-size:11px}
+ .experience--ticket .confirmed-badge{font-size:11px}
+ .experience--ticket .ticket-foot{font-size:7px;letter-spacing:.3px}
+ .experience--ticket .ticket-stub{padding:12px 15px}
+ .experience--ticket .ticket-number{font-size:19px}
+ .experience--ticket .barcode-name{font-size:9px}
+ .experience--ticket .stub-note{font-size:9px}
+ .experience--ticket .ticket-actions{gap:10px;margin-top:17px}
+ .experience--ticket .ticket-actions .pixel-button{font-size:8px;padding:11px 13px;min-height:43px}
+ .experience--ticket .download-feedback{font-size:11px;margin:10px 0 3px}
+ .experience--ticket .text-button{font-size:11px}
+ .experience.experience--ticket .ticket-heading{font-size:clamp(22px,6vw,30px)}
+ .experience.experience--ticket .screen-subtitle{font-size:15px;margin-bottom:15px}
+ .experience.experience--ticket .eyebrow{font-size:11px}
+}
