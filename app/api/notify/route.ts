@@ -40,7 +40,7 @@ export async function POST(request: NextRequest) {
     if ((data.event !== "yes" && data.event !== "confirmed") || !validName(data.guest) || !validName(data.host)) return response(400);
     const day = typeof data.day === "string" ? dateDetails(data.day) : null; const activity = allActivities.find(a => a.id === data.activity);
     if (data.event === "confirmed" && (!day || !activity || !validBouquet(data.bouquet))) return response(400);
-    const token = process.env.TELEGRAM_BOT_TOKEN; const chat = process.env.TELEGRAM_CHAT_ID;
+    const token = process.env.TELEGRAM_BOT_TOKEN?.trim(); const chat = process.env.TELEGRAM_CHAT_ID?.trim();
     if (!token || !chat) return response(); // Runs fully without Telegram configuration.
     const timestamp = new Date().toISOString();
     const lines = [data.event === "yes" ? "💗 She said YES!" : "🎟 Date confirmed!", `Guest: ${data.guest}`, `Host: ${data.host}`];
@@ -51,7 +51,7 @@ export async function POST(request: NextRequest) {
     lines.push(`Timestamp (UTC): ${timestamp}`);
     // No parse_mode: personalized names are treated as plain text, never Telegram HTML.
     const result = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ chat_id: chat, text: lines.join("\n") }), signal: AbortSignal.timeout(7000), cache: "no-store" });
-    if (!result.ok) return response(502);
+    if (!result.ok) { console.error("Telegram notify failed:", result.status, await result.text().catch(() => "")); return response(502); }
     const receipt = await result.json() as { ok?: boolean }; return response(receipt.ok ? 200 : 502);
   } catch { return response(400); } finally { reader.releaseLock(); }
 }
